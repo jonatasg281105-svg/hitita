@@ -1,0 +1,17 @@
+CUNEIFORME HITITA: COMO INSTALAR NO CELULAR
+
+1. Extraia este zip numa pasta.
+2. Em github.com, crie um repositório público chamado hitita.
+3. No repositório, escolha "uploading an existing file" e arraste TODOS os
+   arquivos da pasta (os arquivos soltos, não a pasta). Clique em Commit changes.
+4. Abra Settings > Pages. Em Branch, escolha main e / (root). Clique em Save.
+5. Espere um ou dois minutos e abra no celular:
+   https://SEU-USUARIO.github.io/hitita/
+6. Instale. Android (Chrome): menu > Adicionar à tela inicial > Instalar.
+   iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+
+O progresso fica no aparelho. Faça uma cópia de vez em quando em
+Progresso > Cópia do progresso. Apagar os dados do navegador apaga o progresso.
+
+Fontes de texto: Gentium Book Plus e Noto Sans, licença SIL OFL.
+Demais créditos: no aplicativo, Progresso > Fontes, créditos e método.

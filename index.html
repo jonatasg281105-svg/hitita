@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuneiforme hitita</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c8693d">
+<link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png">
+<meta name="apple-mobile-web-app-title" content="Hitita">
+<style>
+@font-face{font-family:'Gentium Book Plus';font-weight:400;font-style:normal;font-display:swap;src:url(gentium-book-plus-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-weight:400;font-style:italic;font-display:swap;src:url(gentium-book-plus-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-weight:700;font-style:normal;font-display:swap;src:url(gentium-book-plus-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-weight:400;font-style:normal;font-display:swap;src:url(gentium-book-plus-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Gentium Book Plus';font-weight:400;font-style:italic;font-display:swap;src:url(gentium-book-plus-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Gentium Book Plus';font-weight:700;font-style:normal;font-display:swap;src:url(gentium-book-plus-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Sans';font-weight:400;font-style:normal;font-display:swap;src:url(noto-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-weight:600;font-style:normal;font-display:swap;src:url(noto-sans-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-weight:400;font-style:normal;font-display:swap;src:url(noto-sans-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Noto Sans';font-weight:600;font-style:normal;font-display:swap;src:url(noto-sans-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a110d);--ink:light-dark(#2a140b,#f6e9e1);--mut:light-dark(#6f5548,#c2a595);--line:light-dark(#e3d5cc,#46312700);--line:light-dark(#e3d5cc,#463127);--pan:light-dark(#f7efea,#271a14);--clay:light-dark(#c8693d,#8d4525);--cut:#33110a;--hi:light-dark(#f0a47c,#c27449);--acc:light-dark(#1d3f9e,#9db6ff);--on:light-dark(#fff,#101a3a);--ok:light-dark(#1c6b45,#7ed3a6);--bad:light-dark(#a3182b,#ff9aa5);--tx:'Gentium Book Plus',Gentium,'Times New Roman',serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Noto Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--tx);line-height:1.1;margin:0;text-wrap:balance}h2{font-size:32px}h3{font-size:22px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 16px}
+button.p{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:600}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input[type=text],input[type=search],input[type=number]{min-height:48px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);padding:8px 14px;width:100%}
+sup{font-size:.62em;line-height:0;vertical-align:.55em}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}.mut{color:var(--mut)}.t{font-family:var(--tx)}
+[hidden]{display:none!important}
+.sg{display:inline-block;overflow:visible;flex:none}.sg .h{fill:var(--hi)}.sg .c{fill:var(--cut)}.fl .h{display:none}.fl .c{fill:currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--clay);color:#260c05}
+header .w{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:end;justify-content:space-between;padding-top:18px}
+header h1{font-size:34px;padding-bottom:14px}
+nav{display:flex;gap:2px;overflow-x:auto}nav a{flex:none;color:inherit;text-decoration:none;padding:11px 16px;border-radius:8px 8px 0 0;min-height:44px;font-weight:600}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+main{padding-block:24px 72px}
+.meta{display:grid;grid-template-columns:1fr auto;gap:6px 24px;align-items:end;margin-bottom:18px}
+.meta b{font:700 26px/1 var(--tx);font-variant-numeric:tabular-nums}
+.bar{grid-column:1/-1;height:12px;background:var(--pan);border:1px solid var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{border-radius:22px;padding:8px 16px}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-height:440px}
+.clay{background:var(--clay);color:#260c05;padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;position:relative;box-shadow:inset 0 0 60px #0003}
+.clay .k{position:absolute;left:20px;top:14px;font-size:14px;font-weight:600}
+.seq{display:flex;flex-wrap:wrap;gap:22px 30px;align-items:center;justify-content:center}
+.wd{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:center}
+.wd span{display:grid;justify-items:center;align-content:end;gap:8px;font:18px/1.1 var(--tx)}.wd .e{font-weight:700;text-decoration:underline wavy #6b0012}
+.clay img{max-width:100%;max-height:300px;border-radius:4px}
+.side{padding:26px;display:flex;flex-direction:column;gap:14px;background:var(--bg)}
+.side p{margin:0}.big{font:700 38px/1.1 var(--tx);overflow-wrap:anywhere}.big.s{font-size:26px;line-height:1.3}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:auto}.rate button{padding:8px 4px;line-height:1.25}.rate small{display:block;font-size:13px;opacity:.85}
+canvas{touch-action:none;width:100%;max-width:440px;aspect-ratio:1.6;background:#0001;border-radius:8px;cursor:crosshair}
+.ex{border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.ex .sg{margin-right:3px}
+.res{font-weight:600}.ok{color:var(--ok)}.bad{color:var(--bad)}
+@media(max-width:760px){#card{grid-template-columns:minmax(0,1fr)}.clay{padding:44px 16px 24px;min-height:230px}.side{padding:18px}header h1{font-size:28px;padding-bottom:4px}nav a{padding:11px 11px;font-size:15px}}
+</style>
+<header><div class="w"><h1>Cuneiforme hitita</h1><nav aria-label="Seções"><a href="#estudar">Estudar</a><a href="#sinais">Sinais</a><a href="#tabuletas">Tabuletas</a><a href="#progresso">Progresso</a></nav></div></header>
+<main class="w">
+<section id="v-estudar">
+ <div class="meta"><div><b id="mN">0 de 30</b> <span class="mut" id="mT">cartas na meta de hoje</span></div><div id="mS" class="mut"></div><div class="bar" role="progressbar" aria-label="Meta diária" id="mB"><i style="width:0"></i></div></div>
+ <div class="filt" id="modo" role="group" aria-label="O que estudar"></div>
+ <div id="card"><div class="clay"><p>Carregando os sinais…</p></div><div class="side"></div></div>
+ <p class="mut" id="pe" style="display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;font-size:14px"></p>
+</section>
+
+<style>
+.busca{display:grid;grid-template-columns:minmax(0,340px) auto;gap:12px;align-items:center;margin:16px 0 20px;justify-content:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.grid button{display:grid;justify-items:center;align-content:space-between;gap:8px;padding:14px 6px 8px;min-height:112px;position:relative;border-radius:8px;font:17px/1.15 var(--tx);overflow:hidden}
+.grid button::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:var(--p,0%);background:var(--acc)}
+.grid .g{display:flex;gap:4px;align-items:center;min-height:52px}.grid .mm{font:13px/1.2 'Noto Sans',sans-serif;color:var(--mut)}
+dialog{border:0;border-radius:14px;padding:0;width:min(680px,calc(100vw - 24px));background:var(--bg);color:var(--ink);max-height:92vh}dialog::backdrop{background:#1a0a05b0}
+dialog .clay{min-height:210px}dialog .in{padding:22px;display:grid;gap:12px}dialog p{margin:0}
+@media(max-width:600px){.busca{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="v-sinais" hidden>
+ <h2>Todos os sinais do programa</h2>
+ <div class="busca"><input type="search" id="q" placeholder="Buscar leitura ou significado" aria-label="Buscar leitura ou significado"><div class="filt" id="tipo" style="margin:0" role="group" aria-label="Tipo de sinal"></div></div>
+ <div class="grid" id="grade"></div>
+</section>
+
+<style>
+.tab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;padding-block:28px;border-top:1px solid var(--line)}
+.tab>img,.gal img{width:100%;border-radius:10px;display:block;background:#fff}.tab h3{margin-bottom:6px}
+.ln{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 10px;padding:12px 0;border-top:1px solid var(--line)}.ln p{margin:0}.ln>span{font:16px/1.5 var(--tx);color:var(--mut)}
+.ln .r{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:6px}.ln .r div{display:flex;gap:2px;align-items:center}.ln .r button{border:0;padding:4px 3px;min-height:40px;background:none;display:inline-flex;align-items:center}.ln .r button:hover{background:var(--pan)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;padding-block:28px;border-top:1px solid var(--line)}.gal img{height:290px;object-fit:cover}.gal figure{margin:0}.gal figcaption{font-size:15px;padding-top:8px}
+@media(max-width:760px){.tab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="v-tabuletas" hidden>
+ <h2>Tabuletas de Ḫattuša</h2>
+ <p class="mut" style="max-width:66ch">Compare a peça com a leitura linha a linha. Toque em um sinal para abrir sua ficha.</p>
+ <article class="tab"><img src="vbot32.jpg" alt="Foto da tabuleta VBoT 32, argila avermelhada com linhas de cuneiforme"><div><h3>VBoT 32, festival da deusa Teteshapi</h3><p class="mut">CTH 738. Anverso, coluna I. Museu do Instituto Oriental de Chicago, A6007. Os traços horizontais da foto separam os parágrafos: linhas 3 a 6, 7 a 11 e 12 a 17.</p><div id="l-vbot32"></div></div></article>
+ <article class="tab"><img src="kbo3-7.jpg" alt="Autografia das primeiras linhas do mito de Illuyanka"><div><h3>KBo 3.7, mito de Illuyanka</h3><p class="mut">CTH 321. Autografia do início da coluna I (parte marcada CTH 321 A), com um fragmento paralelo acima e a primeira linha reconstituída embaixo.</p><div id="l-kbo37"></div></div></article>
+ <div class="gal">
+  <figure><img src="bronze.jpg" alt="Tabuleta de bronze com correntes"><figcaption><b>Tabuleta de bronze</b><br>Tratado entre Tudḫaliya IV e Kurunta de Tarḫuntašša, achado em 1986. Museu das Civilizações da Anatólia.</figcaption></figure>
+  <figure><img src="vbot30.jpg" alt="Fragmento de tabuleta VBoT 30"><figcaption><b>VBoT 30</b><br>Fragmento do século XIII a.C., talvez um depoimento. CTH 832, Chicago A6004.</figcaption></figure>
+  <figure><img src="kbo14.jpg" alt="Desenho da tabuleta KBo 14.1"><figcaption><b>KBo 14.1</b><br>Cópia à mão dos Feitos de Šuppiluliuma I.</figcaption></figure>
+  <figure><img src="kbo19.jpg" style="object-fit:contain" alt="Autografia de KBo 19.73 com um nome destacado"><figcaption><b>KBo 19.73</b><br>Tratado com Alakšandu de Wiluša (CTH 76). O destaque marca o nome Alakšandu.</figcaption></figure>
+ </div>
+</section>
+
+<style>
+.num{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin:20px 0 32px}.num div{background:var(--bg);padding:16px 12px 16px 0;padding-left:12px}.num b{display:block;font:700 42px/1 var(--tx);font-variant-numeric:tabular-nums}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:36px}.duas h3{margin-bottom:14px}
+.dk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:14px}.dk i{grid-column:1/-1;display:flex;height:14px;background:var(--pan);border-radius:4px;overflow:hidden}.dk u{display:block;height:100%;background:var(--acc)}.dk u+u{background:var(--clay)}
+#cal{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:4px;grid-auto-columns:minmax(0,22px)}#cal i{aspect-ratio:1;border-radius:3px;background:var(--pan);border:1px solid var(--line)}#cal .q{background:var(--hi)}#cal .g{background:var(--acc);border-color:var(--acc)}#cal .f{visibility:hidden}
+#prev{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;height:150px}#prev div{display:grid;grid-template-rows:auto 1fr auto;text-align:center;font-size:14px}#prev i{align-self:end;background:var(--clay);border-radius:4px 4px 0 0;min-height:2px}
+.cfg{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,220px));align-items:end}.cfg label{display:grid;gap:4px}
+details{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;font-size:15px}summary{cursor:pointer;font-weight:600;min-height:32px}details a{color:var(--acc)}details p{max-width:75ch}
+@media(max-width:760px){.duas{grid-template-columns:minmax(0,1fr)}.num{grid-template-columns:1fr 1fr}.num b{font-size:34px}}
+</style>
+<section id="v-progresso" hidden>
+ <h2>Seu progresso</h2>
+ <div class="num" id="num"></div>
+ <div class="duas"><div><h3>Dias de estudo</h3><div id="cal"></div><p class="mut" style="font-size:14px">Azul: meta batida. Argila: estudou, mas sem completar a meta.</p></div><div><h3>Revisões dos próximos 7 dias</h3><div id="prev"></div></div>
+ <div><h3>Por baralho</h3><div id="dks"></div><p class="mut" style="font-size:14px">Azul: dominadas (intervalo de 21 dias ou mais). Argila: em andamento.</p></div>
+ <div><h3>Metas</h3><div class="cfg"><label>Cartas por dia<input type="number" id="cMeta" min="5" max="300" step="5"></label><label>Cartas novas por dia<input type="number" id="cNovas" min="0" max="60"></label></div><p class="mut" style="font-size:14px">Se as revisões e as cartas novas do dia acabarem antes, a meta também conta como batida.</p><p id="sv" class="mut" style="font-size:14px"></p><h3 style="margin:26px 0 8px">Cópia do progresso</h3><p class="mut" style="font-size:14px;margin:0 0 10px">Serve para levar o progresso a outro aparelho ou guardar uma reserva. Restaurar junta os dois registros e mantém a revisão mais recente de cada carta.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><button id="bC">Copiar progresso</button><button id="bD">Baixar arquivo</button><button id="bA">Abrir arquivo</button><input type="file" id="bF" accept=".json,application/json" hidden></div><textarea id="bT" rows="3" aria-label="Código do progresso" placeholder="Para restaurar, cole aqui o código copiado" style="width:100%;margin:10px 0;padding:10px 14px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:inherit;font:16px/1.4 inherit"></textarea><button id="bR">Restaurar do código</button><p id="bM" role="status" style="font-size:14px"></p><p id="zr"><button id="zera">Apagar todo o progresso</button></p></div></div>
+ <details><summary>Fontes, créditos e método</summary>
+ <p><b>Desenho dos sinais.</b> Formas hititas das fontes Ullikummi: “Fonts created by Sylvie Vanséveren, available on the Hethitologie Portal Mainz”, reproduzidas da <a href="https://ctan.org/pkg/hittype">lista de sinais do pacote HitType</a>, uso não comercial. Números HZL: Rüster e Neu, <i>Hethitisches Zeichenlexikon</i>.</p>
+ <p><b>Textos.</b> Transliterações do <a href="https://hethport.net/TLHdig/">TLHdig, Hethitologie-Portal Mainz</a> (CC BY-SA 4.0), com lacunas completadas nas cartas para que a palavra apareça inteira. Traduções para o português feitas para este programa: confira com uma edição antes de citar.</p>
+ <p><b>Imagens, via Wikimedia Commons.</b> VBoT 32 e VBoT 30: Mx. Granger, CC0. KBo 3.7: domínio público. Tabuleta de bronze: Bjørn Christian Tørrissen, CC BY-SA 3.0. KBo 14.1: Didia, CC BY-SA 3.0. KBo 19.73: Laszlovszky András, CC BY-SA 3.0. As imagens foram recortadas.</p>
+ <p><b>Repetição espaçada.</b> Variante do SM-2: cada carta tem um intervalo e um fator de facilidade. Uma carta nova precisa de dois acertos no dia para passar ao dia seguinte. A transcrição de uma palavra só entra quando você já viu todos os seus sinais. A carta de desenho entra quando o reconhecimento do sinal chega a 4 dias.</p></details>
+</section>
+</main>
+<dialog id="dlg" aria-label="Ficha do sinal"></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const tr=s=>esc(s).replace(/\{([^}]+)\}/g,'<sup>$1</sup>').replace('wi+pí','wi<sub>pí</sub>');
+const dia=(n=0)=>{const d=new Date();d.setDate(d.getDate()+n);return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
+let G={},S=[],L=[],T=[],P=[],TB=[],C=new Map,byCode={};
+let st={c:{},d:{},cfg:{meta:30,novas:10,t:0},z:0},modo='tudo',tipo='s';
+/* ---------- desenho ---------- */
+const sig=(c,h=60,k='a',cl='')=>{const g=G[c];if(!g)return'';const[w,H,p]=g[k]||g.a,u=h/150;return`<svg class="sg ${cl}" width="${(w*u).toFixed(1)}" height="${(H*u).toFixed(1)}" viewBox="0 0 ${w} ${H}" aria-hidden="true"><path class="h" transform="translate(2.5 3.5)" d="${p}"/><path class="c" d="${p}"/></svg>`};
+const seq=(w,h,ler,err)=>'<div class="seq">'+w.map(p=>'<div class="wd">'+p.map(([t,c])=>`<span class="${err&&err.has(p)?'e':''}">${sig(c,h)}${ler?tr(t):''}</span>`).join('')+'</div>').join('')+'</div>';
+/* ---------- gravação ---------- */
+const KEY='cuneiforme-hitita';let tm=0;
+const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const junta=o=>{if(!o||!o.c)return;if((o.z||0)>st.z){st={...o,cfg:o.cfg||st.cfg};return}if((o.z||0)<st.z)return;
+ for(const k in o.c)if(!st.c[k]||o.c[k][5]>st.c[k][5])st.c[k]=o.c[k];
+ for(const k in o.d){const a=st.d[k],b=o.d[k];if(!a||b[0]>a[0])st.d[k]=[...b];if(a&&(a[3]||b[3]))st.d[k][3]=1}
+ if(o.cfg&&(o.cfg.t||0)>(st.cfg.t||0))st.cfg=o.cfg};
+const aviso=t=>{$('sv').textContent=t};
+function manda(){local();aviso('Progresso salvo neste aparelho.')}
+const salva=()=>{local();clearTimeout(tm);tm=setTimeout(manda,1200)};
+addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(tm);manda()}});
+function liga(){aviso('Progresso salvo neste aparelho.');navigator.storage?.persist?.().catch(()=>{})}
+/* ---------- cartas ---------- */
+const NOME={s:'Silabário',u:'Sumerogramas',k:'Acadogramas',t:'Transcrição',p:'Tabuleta',r:'Desenho'};
+const monta=()=>{S.forEach(x=>C.set('s:'+x.c,{id:'s:'+x.c,k:'s',x,cs:[x.c]}));L.forEach(x=>C.set(x.k+':'+x.t,{id:x.k+':'+x.t,k:x.k,x,cs:x.s}));T.forEach(x=>C.set('t:'+x.t,{id:'t:'+x.t,k:'t',x,cs:x.w.flat().map(y=>y[1])}));P.forEach(x=>C.set('p:'+x.g,{id:'p:'+x.g,k:'p',x,cs:x.w.flat().map(y=>y[1])}));S.forEach(x=>C.set('r:'+x.c,{id:'r:'+x.c,k:'r',x,cs:[x.c]}));
+ for(const c of C.values())if('suk'.includes(c.k))for(const y of c.cs)(byCode[y]??=[]).push(c)};
+const visto=()=>{const v=new Set;for(const k in st.c){const c=C.get(k);if(c&&c.k!=='r')c.cs.forEach(y=>v.add(y))}return v};
+const pode=(c,v)=>c.k==='r'?(st.c['s:'+c.x.c]?.[1]||0)>=4:'tp'.includes(c.k)?c.cs.every(y=>v.has(y)||!byCode[y]):true;
+const noModo=c=>modo==='tudo'||(modo==='t'?'tp'.includes(c.k):c.k===modo);
+const RITMO='sssusskstsusrpt';
+const hoje=()=>st.d[dia()]??=[0,0,0,0];
+/* carta: [vence, intervalo, facilidade, vistas, lapsos, carimbo, passo] */
+let fila=[],cont=0,cur=null,fim=false,antes=null;
+const pend=()=>[...C.values()].filter(c=>noModo(c)&&st.c[c.id]&&st.c[c.id][0]<=dia());
+function novaCarta(){const h=hoje();if(h[2]>=st.cfg.novas)return null;const v=visto(),l=[...C.values()].filter(c=>noModo(c)&&!st.c[c.id]&&pode(c,v));if(!l.length)return null;const n=Object.keys(st.c).length;for(let i=0;i<RITMO.length;i++){const k=RITMO[(n+i)%RITMO.length],a=l.find(c=>c.k===k);if(a)return a}return l[0]}
+function prox(){fim=false;const na=new Set(fila.map(f=>f.id));fila=fila.filter(f=>st.c[f.id]&&st.c[f.id][0]<=dia());
+ const pr=fila.filter(f=>f.n<=cont&&noModo(C.get(f.id))).sort((a,b)=>a.n-b.n)[0];
+ if(pr){fila.splice(fila.indexOf(pr),1);cur={c:C.get(pr.id)};return pinta()}
+ const dv=pend().filter(c=>!na.has(c.id)).sort((a,b)=>st.c[a.id][0]-st.c[b.id][0]||(st.c[a.id][5]-st.c[b.id][5]));const nv=novaCarta();
+ if(nv&&(!dv.length||cont%3===2)){cur={c:nv,nova:'suk'.includes(nv.k)};return pinta()}
+ if(dv.length){cur={c:dv[Math.floor(Math.random()*Math.min(6,dv.length))]};return pinta()}
+ const r=fila.filter(f=>noModo(C.get(f.id))).sort((a,b)=>a.n-b.n)[0];
+ if(r){fila.splice(fila.indexOf(r),1);cur={c:C.get(r.id)};return pinta()}
+ cur=null;fim=true;if(modo==='tudo'&&hoje()[0]>0&&!hoje()[3]){hoje()[3]=1;salva()}pinta()}
+function calc(id,q){const a=st.c[id]||[0,0,250,0,0,0,1];let[,iv,ef,n,lp,,ps]=a,v=dia(),es=0;n++;
+ if(ps){if(q===0){ps=1;es=3}else if(q===1)es=5;else if(q===2&&ps===1){ps=2;es=8}else{iv=q===3?Math.max(4,iv):Math.max(1,iv);ps=0}}
+ else if(q===0){lp++;ef=Math.max(130,ef-20);iv=Math.max(1,Math.round(iv*.2));ps=2;es=4}
+ else{const o=iv;ef=Math.max(130,ef+[0,-15,0,15][q]);iv=Math.max(o+1,Math.round(o*(q===1?1.2:ef/100*(q===3?1.3:1))));if(iv>7)iv+=Math.round((Math.random()-.5)*iv*.1)}
+ if(!ps)v+=iv;return{a:[v,iv,ef,n,lp,Date.now(),ps],es}}
+const quando=(id,q)=>{const r=calc(id,q);if(r.es)return'hoje';const d=r.a[1];return d===1?'1 dia':d<30?d+' dias':d<365?Math.round(d/30)+(d<45?' mês':' meses'):(d/365).toFixed(1).replace('.',',')+' anos'};
+function nota(q){if(!cur||!(cur.vira||cur.nova))return;const id=cur.c.id,h=hoje();antes={id,c:st.c[id]&&[...st.c[id]],h:[...h],dk:dia(),fila:[...fila],cur:cur.c,nova:cur.nova,cont};
+ if(!st.c[id])h[2]++;
+ if(cur.nova&&q===-1){st.c[id]=[dia(),0,250,0,0,Date.now(),1];fila.push({id,n:cont+3})}
+ else{const r=calc(id,q);st.c[id]=r.a;if(r.es)fila.push({id,n:cont+r.es});h[0]++;if(q)h[1]++;if(h[0]>=st.cfg.meta)h[3]=1}
+ cont++;salva();prox();topo()}
+function desfaz(){if(!antes)return;const a=antes;antes=null;if(a.c)st.c[a.id]=a.c;else delete st.c[a.id];st.d[a.dk]=a.h;fila=a.fila;cont=a.cont;cur={c:a.cur,nova:a.nova};fim=false;salva();pinta();topo()}
+/* ---------- correção ---------- */
+const lim=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[{}ᵈ]/g,'').replace(/[₀-₉]/g,c=>'').replace(/[^a-z]/g,'').replace(/y/g,'i').replace(/j/g,'i').replace(/w/g,'u');
+const limP=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z ]/g,' ').split(/\s+/).filter(x=>x.length>2);
+function confere(c,t){const x=c.x;if(!t.trim())return null;
+ if(c.k==='s')return{ok:t.split(/[,;/ ]+/).filter(Boolean).every(p=>x.v.some(v=>lim(v)===lim(p)))};
+ if('uk'.includes(c.k)){const nm=x.t.split(/[()]/).map(s=>lim(s)).filter(Boolean),a=nm.includes(lim(t))||nm.includes(lim(t.replace(/^d\s*/,''))),b=limP(x.m),m=limP(t);return{ok:a||(m.length>0&&m.every(y=>b.includes(y)))}}
+ /* transcrição: alinha sinal a sinal pela maior subsequência comum */
+ const alvo=x.w.flat(),A=alvo.map(y=>lim(y[0])||y[0]),B=t.replace(/\{|\}/g,'-').split(/[-. ]+/).map(y=>lim(y)||y).filter(Boolean),n=A.length,m=B.length,D=Array.from({length:n+1},()=>Array(m+1).fill(0));
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)D[i][j]=A[i]===B[j]?1+D[i+1][j+1]:Math.max(D[i+1][j],D[i][j+1]);
+ const e=new Set;let i=0,j=0;while(i<n){if(j<m&&A[i]===B[j]){i++;j++}else if(j<m&&D[i][j+1]>=D[i+1][j])j++;else{e.add(alvo[i]);i++}}
+ const tudo=lim(x.w.flat().map(y=>y[0]).join(''))===lim(t);return{ok:tudo||!e.size,err:tudo?new Set:e,n}}
+/* ---------- tela de estudo ---------- */
+function exemplos(cs,n=2){const f=c=>cs.includes(c);const l=T.filter(x=>cs.every(y=>x.w.flat().some(z=>z[1]===y))).sort((a,b)=>a.w.flat().length-b.w.flat().length).slice(0,n);return l.map(x=>`<div class="ex"><div class="fl" style="display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;margin-bottom:4px">${x.w.map(p=>'<span style="display:inline-flex;align-items:center">'+p.map(z=>sig(z[1],26)).join('')+'</span>').join('')}</div><span class="t">${tr(x.t)}</span>, ${esc(x.m)}. <span class="mut">${esc(x.f)}</span></div>`).join('')}
+const H=c=>c.cs.map(y=>G[y]?.h).filter(Boolean).join(' + ');
+function verso(c){const x=c.x;if(c.k==='s'||c.k==='r'){const b=G[x.c].b;return`<p class="big">${tr(x.v.join(', '))}</p>${x.n?`<p>${tr(x.n)}</p>`:''}<p class="mut">HZL ${G[x.c].h}${b?' · variante: ':''}${b?'<span class="fl" style="vertical-align:middle">'+sig(x.c,34,'b')+'</span>':''}</p>`}
+ if('uk'.includes(c.k))return`<p class="big">${tr(x.t)}</p><p style="font-size:19px">${esc(x.m)}</p>${x.h?`<p>Leitura hitita: <i class="t" style="font-size:18px">${esc(x.h)}</i></p>`:''}${x.n?`<p>${tr(x.n)}</p>`:''}<p class="mut">HZL ${H(c)}</p>`;
+ return`<p class="big s">${tr(x.t)}</p><p style="font-size:18px">${esc(x.m)}</p><p class="mut">${esc(x.f)}</p>`}
+const PERG={s:'Que sílaba é esta?',u:'Que sumerograma é este?',k:'Que acadograma é este?',t:'Transcreva os sinais',p:'Transcreva o trecho da tabuleta',r:'Desenhe este sinal'};
+function pinta(){const a=aba();if(a==='sinais')return grade();if(a==='progresso')return prog();if(a==='tabuletas')return;
+ const E=$('card');$('pe').innerHTML='';
+ if(!cur){const h=hoje(),am=[...C.values()].filter(c=>noModo(c)&&st.c[c.id]&&st.c[c.id][0]===dia(1)).length,v=visto(),mais=[...C.values()].some(c=>noModo(c)&&!st.c[c.id]&&pode(c,v));
+  E.innerHTML=`<div class="clay">${sig('122FE',120)}<b class="t" style="font-size:22px">TI, vida</b></div><div class="side"><h2>${modo==='tudo'?'Você terminou por hoje':'Nada pendente neste baralho'}</h2><p>${h[0]} ${h[0]===1?'carta respondida':'cartas respondidas'} hoje, ${h[1]} ${h[1]===1?'acerto':'acertos'}. ${am?`Amanhã voltam ${am} para revisão.`:''}</p>${mais?'<button class="p" id="mais">Aprender mais 5 cartas</button>':modo==='t'?'<p class="mut">As transcrições aparecem conforme você aprende os sinais de cada palavra.</p>':modo==='r'?'<p class="mut">O desenho de um sinal entra quando o reconhecimento dele chega a 4 dias.</p>':''}</div>`;
+  if(mais)$('mais').onclick=()=>{h[2]-=5;salva();prox()};rod();return}
+ const c=cur.c,x=c.x,s=st.c[c.id],vi=cur.vira||cur.nova;let L1;
+ const tam=c.cs.length>12?52:c.cs.length>6?66:84;
+ if(c.k==='r')L1=`<span class="big">${tr(x.v.join(', '))}</span><canvas id="cv" width="880" height="550" aria-label="Área para desenhar o sinal"></canvas>`;
+ else if(c.k==='s')L1=sig(x.c,170);else if('uk'.includes(c.k))L1=`<div class="seq" style="gap:18px">${c.cs.map(y=>sig(y,c.cs.length>2?96:130)).join('')}</div>`;
+ else L1=(c.k==='p'?`<img src="${esc(x.g)}" alt="Trecho da tabuleta">`:'')+(c.k==='t'||vi?seq(x.w,c.k==='p'?56:tam,vi,cur.err):'');
+ let D;
+ if(cur.nova)D=`<p class="mut">Sinal novo. Observe a forma e a leitura.</p>${verso(c)}${exemplos(c.cs,1)}<div class="rate" style="grid-template-columns:1fr 1fr"><button id="sei">Já sei<small>volta em 4 dias</small></button><button class="p" id="ap">Aprender<small>volta logo</small></button></div>`;
+ else if(!vi)D=`<h3>${PERG[c.k]}</h3>${c.k==='r'?'<p class="mut">Desenhe na argila com o dedo ou o mouse e depois compare.</p><button id="lp">Limpar desenho</button><button class="p" id="mo">Mostrar o sinal</button>':`<input type="text" id="resp" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Sua resposta" placeholder="${'tp'.includes(c.k)?'por exemplo: nu ma-a-an':'uk'.includes(c.k)?'leitura ou significado':'por exemplo: na'}" value="${esc(cur.txt||'')}"><p class="mut" style="font-size:14px">Acentos e números são opcionais: h vale ḫ, s vale š.</p><button class="p" id="mo">Conferir</button>`}`;
+ else{const sg=cur.res?cur.res.ok?2:0:c.k==='r'?2:-1;D=`${cur.res?`<p class="res ${cur.res.ok?'ok':'bad'}">${cur.res.ok?'Certo':'Não foi desta vez'}${cur.txt?`: você escreveu “${esc(cur.txt)}”`:''}</p>`:''}${c.k==='r'?'<p class="mut">O modelo aparece em azul sobre o seu desenho.</p>':''}${verso(c)}${'suk'.includes(c.k)?exemplos(c.cs,2):''}<div class="rate">${['Errei','Difícil','Bom','Fácil'].map((n,i)=>`<button data-q="${i}" class="${i===sg?'p':''}">${n}<small>${quando(c.id,i)}</small></button>`).join('')}</div>`}
+ const dz=cur.traco;E.innerHTML=`<div class="clay"><span class="k">${NOME[c.k]}${s?'':' · nova'}</span>${L1}</div><div class="side">${D}</div>`;
+ if(c.k==='r')tela(dz,vi);
+ if(cur.nova){$('ap').onclick=()=>nota(-1);$('sei').onclick=()=>nota(3)}
+ else if(!vi){$('mo').onclick=vira;if($('resp')){$('resp').oninput=e=>cur.txt=e.target.value;$('resp').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();vira()}};if(matchMedia('(hover:hover)').matches)$('resp').focus({preventScroll:true})}if($('lp'))$('lp').onclick=()=>{cur.traco=[];pinta()}}
+ else E.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>nota(+b.dataset.q));
+ rod()}
+function vira(){if(!cur||cur.vira)return;cur.res=cur.c.k==='r'?null:confere(cur.c,cur.txt||'');if(cur.res?.err){cur.err=cur.res.err}cur.vira=true;pinta()}
+function rod(){const p=pend().length,h=hoje(),nv=Math.max(0,st.cfg.novas-h[2]);$('pe').innerHTML=`<span>${p} para revisar hoje</span><span>até ${nv} novas</span>${antes?'<button id="dz">Desfazer última</button>':''}<span>Teclado: Enter confere, 1 a 4 avaliam</span>`;if(antes)$('dz').onclick=desfaz}
+function tela(tr0,vi){const cv=$('cv'),x=cv.getContext('2d');cur.traco=tr0||[];const g=G[cur.c.x.c].a;
+ const des=()=>{x.clearRect(0,0,880,550);if(vi){const k=Math.min(700/g[0],400/g[1]);x.save();x.translate(440-g[0]*k/2,275-g[1]*k/2);x.scale(k,k);x.globalAlpha=.75;x.fillStyle='#1d3f9e';x.fill(new Path2D(g[2]));x.restore()}x.strokeStyle='#33110a';x.lineWidth=11;x.lineCap=x.lineJoin='round';for(const t of cur.traco){x.beginPath();t.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));if(t.length===1)x.lineTo(t[0][0]+1,t[0][1]);x.stroke()}};des();if(vi)return;
+ const pt=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*880/r.width,(e.clientY-r.top)*550/r.height]};let on=false;
+ cv.onpointerdown=e=>{on=true;try{cv.setPointerCapture(e.pointerId)}catch{}cur.traco.push([pt(e)]);des()};cv.onpointermove=e=>{if(on){cur.traco.at(-1).push(pt(e));des()}};cv.onpointerup=cv.onpointercancel=()=>on=false}
+/* ---------- meta ---------- */
+const seqDias=()=>{let n=0,i=st.d[dia()]?.[3]?0:-1;while(st.d[dia(i)]?.[3]){n++;i--}return n};
+function topo(){const h=hoje(),m=st.cfg.meta;$('mN').textContent=`${h[0]} de ${m}`;$('mT').textContent=h[3]?'Meta de hoje batida':'cartas na meta de hoje';const q=seqDias();$('mS').textContent=q?`${q} ${q===1?'dia seguido':'dias seguidos'}`:'';$('mB').firstElementChild.style.width=(h[3]?100:Math.min(100,h[0]/m*100))+'%';$('mB').setAttribute('aria-valuenow',h[0]);$('mB').setAttribute('aria-valuemax',m)}
+function chips(){$('modo').innerHTML=[['tudo','Tudo'],['s','Silabário'],['u','Sumerogramas'],['k','Acadogramas'],['t','Transcrição'],['r','Desenho']].map(([k,n])=>`<button class="chip" data-m="${k}" aria-pressed="${k===modo}">${n}</button>`).join('');$('modo').querySelectorAll('button').forEach(b=>b.onclick=()=>{modo=b.dataset.m;chips();prox()});
+ $('tipo').innerHTML=[['s','Silabário'],['u','Sumerogramas'],['k','Acadogramas']].map(([k,n])=>`<button class="chip" data-m="${k}" aria-pressed="${k===tipo}">${n}</button>`).join('');$('tipo').querySelectorAll('button').forEach(b=>b.onclick=()=>{tipo=b.dataset.m;chips();grade()})}
+/* ---------- sinais ---------- */
+const forca=id=>{const a=st.c[id];return a?Math.min(100,8+a[1]/21*92):0};
+function grade(){const q=lim($('q').value),l=[...C.values()].filter(c=>'suk'.includes(c.k)&&(q?(c.k==='s'?c.x.v.some(v=>lim(v)===q||(q.length>1&&lim(v).startsWith(q))):lim(c.x.t).includes(q)||lim(c.x.m).includes(q)||(c.x.h&&lim(c.x.h).startsWith(q))):c.k===tipo));
+ $('grade').innerHTML=l.map(c=>`<button data-i="${esc(c.id)}" style="--p:${forca(c.id)}%"><span class="g fl">${c.cs.map(y=>sig(y,c.cs.length>2?30:c.cs.length>1?38:54)).join('')}</span><span>${tr(c.k==='s'?c.x.v.slice(0,2).join(', '):c.x.t)}</span>${c.k==='s'?'':`<span class="mm">${esc(c.x.m.split(/[,(]/)[0])}</span>`}</button>`).join('')||'<p>Nenhum sinal com essa busca.</p>'}
+$('grade').onclick=e=>{const b=e.target.closest('[data-i]');if(b)ficha(b.dataset.i)};$('q').oninput=grade;
+function ficha(id){const c=C.get(id),a=st.c[id],o=[...new Set(c.cs.flatMap(y=>byCode[y]||[]))].filter(z=>z!==c&&z.cs.length<=c.cs.length+1).slice(0,8),D=$('dlg');
+ D.innerHTML=`<div class="clay"><span class="k">${NOME[c.k]}</span><div class="seq">${c.cs.map(y=>sig(y,c.cs.length>2?96:140)).join('')}</div></div><div class="in">${verso(c)}${exemplos(c.cs,3)}${o.length?`<div class="ex">Mesmo sinal: ${o.map(z=>`<button data-o="${esc(z.id)}" style="margin:3px">${tr(z.k==='s'?z.x.v[0]:z.x.t)}</button>`).join('')}</div>`:''}<p class="mut">${a?a[6]?'Em aprendizado.':`Intervalo atual: ${a[1]} ${a[1]===1?'dia':'dias'}. Lapsos: ${a[4]}.`:'Ainda não estudada.'}</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="p" id="fe">${a?'Revisar agora':'Estudar agora'}</button><button id="fx">Fechar</button></div></div>`;
+ D.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>ficha(b.dataset.o));$('fx').onclick=()=>D.close();$('fe').onclick=()=>{D.close();if(modo!=='tudo'){modo='tudo';chips()}fila=fila.filter(f=>f.id!==id);cur={c,nova:!a};fim=false;if(aba()==='estudar')pinta();else location.hash='estudar'};if(!D.open)D.showModal();D.scrollTop=0}
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+/* ---------- tabuletas ---------- */
+function tabs(){for(const t of TB){const E=$('l-'+t.k);E.innerHTML=t.l.map(l=>`<div class="ln"><span>${esc(l.n)}</span><div><div class="r fl">${l.w.map(p=>'<div>'+p.map(z=>`<button data-c="${z[1]}" aria-label="Sinal ${esc(z[0])}">${sig(z[1],34)}</button>`).join('')+'</div>').join('')}</div><p class="t" style="font-size:18px">${tr(l.t)}</p><p class="mut">${esc(l.m)}</p></div></div>`).join('');E.onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=(byCode[b.dataset.c]||[]).sort((a,z)=>a.cs.length-z.cs.length)[0];if(c)ficha(c.id)}}}
+/* ---------- progresso ---------- */
+function prog(){const ids=Object.keys(st.c).filter(k=>C.has(k)),dom=ids.filter(k=>st.c[k][1]>=21&&!st.c[k][6]).length;let r=0,a=0;for(const k in st.d){r+=st.d[k][0];a+=st.d[k][1]}
+ $('num').innerHTML=[[seqDias(),seqDias()===1?'dia seguido':'dias seguidos'],[ids.length,'cartas vistas'],[dom,'dominadas'],[r?Math.round(a/r*100)+'%':'0%','de acertos']].map(([b,t])=>`<div><b>${b}</b>${t}</div>`).join('');
+ const wd=(new Date().getDay()+6)%7,N=17*7+wd;$('cal').innerHTML=Array.from({length:18*7},(_,i)=>{const o=i-N,d=st.d[dia(o)],dt=new Date();dt.setDate(dt.getDate()+o);return`<i class="${o>0?'f':d?.[3]?'g':d?.[0]?'q':''}" title="${dt.toLocaleDateString('pt-BR')}: ${d?d[0]:0} cartas"></i>`}).join('');
+ const pv=Array.from({length:7},(_,i)=>ids.filter(k=>i?st.c[k][0]===dia(i):st.c[k][0]<=dia()).length),mx=Math.max(1,...pv);$('prev').innerHTML=pv.map((n,i)=>{const d=new Date();d.setDate(d.getDate()+i);return`<div><span>${n}</span><i style="height:${n/mx*100}%"></i><span class="mut">${i?d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.',''):'hoje'}</span></div>`}).join('');
+ $('dks').innerHTML=['s','u','k','t','p','r'].map(k=>{const l=[...C.values()].filter(c=>c.k===k),v=l.filter(c=>st.c[c.id]),d=v.filter(c=>st.c[c.id][1]>=21&&!st.c[c.id][6]).length;return`<div class="dk"><span>${k==='p'?'Trechos de tabuleta':NOME[k]}</span><span class="mut">${v.length} de ${l.length}</span><i><u style="width:${d/l.length*100}%"></u><u style="width:${(v.length-d)/l.length*100}%"></u></i></div>`}).join('');
+ if(document.activeElement!==$('cMeta'))$('cMeta').value=st.cfg.meta;if(document.activeElement!==$('cNovas'))$('cNovas').value=st.cfg.novas}
+const cfg=()=>{const m=Math.round(+$('cMeta').value),n=Math.round(+$('cNovas').value);if(m>=1)st.cfg.meta=Math.min(300,m);if($('cNovas').value!==''&&n>=0)st.cfg.novas=Math.min(60,n);st.cfg.t=Date.now();if(hoje()[0]>=st.cfg.meta)hoje()[3]=1;salva();topo();if(!cur)prox()};$('cMeta').onchange=$('cNovas').onchange=cfg;
+const zb=()=>{$('zr').innerHTML='<button id="zera">Apagar todo o progresso</button>';$('zera').onclick=()=>{$('zr').innerHTML='Apagar tudo? Não dá para recuperar. <button id="zs">Apagar</button> <button id="zn">Cancelar</button>';$('zn').onclick=zb;$('zs').onclick=()=>{st={c:{},d:{},cfg:st.cfg,z:Date.now()};fila=[];antes=null;cont=0;salva();topo();zb();prox();prog()}}};zb();
+/* ---------- cópia ---------- */
+const diz=t=>{$('bM').textContent=t};
+const limpa=o=>{if(!o||typeof o.c!=='object'||!o.c||typeof o.d!=='object'||!o.d)throw 0;const N=(a,n)=>Array.isArray(a)&&a.length>=n&&a.every(x=>typeof x==='number'&&isFinite(x)),q={c:{},d:{},cfg:{...st.cfg},z:st.z};for(const k in o.c)if(C.has(k)&&N(o.c[k],7))q.c[k]=o.c[k].slice(0,7);for(const k in o.d)if(/^\d+$/.test(k)&&N(o.d[k],3))q.d[k]=[...o.d[k],0].slice(0,4);const g=o.cfg||{};if(N([g.meta,g.novas],2))q.cfg={meta:Math.min(300,Math.max(1,g.meta)),novas:Math.min(60,Math.max(0,g.novas)),t:+g.t||0};return q};
+const restaura=t=>{try{const q=limpa(JSON.parse(t)),n=Object.keys(q.c).length;if(!n){diz('Esse código não tem nenhuma carta estudada.');return}junta(q);salva();topo();prox();prog();diz(n+(n===1?' carta restaurada.':' cartas restauradas.'));$('bT').value=''}catch{diz('Código inválido. Copie de novo o progresso inteiro, do primeiro ao último caractere.')}};
+$('bC').onclick=async()=>{const t=JSON.stringify(st);try{await navigator.clipboard.writeText(t);diz('Copiado. Cole no outro aparelho, em Progresso.')}catch{$('bT').value=t;$('bT').select();diz('Selecione e copie o código acima.')}};
+$('bR').onclick=()=>restaura($('bT').value);
+$('bD').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(st)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='progresso-hitita.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),5e3);diz('Arquivo progresso-hitita.json gerado.')};
+$('bA').onclick=()=>$('bF').click();$('bF').onchange=async e=>{const f=e.target.files[0];if(f)restaura(await f.text());e.target.value=''};
+/* ---------- navegação ---------- */
+const ABAS=['estudar','sinais','tabuletas','progresso'],aba=()=>{const h=location.hash.slice(1);return ABAS.includes(h)?h:'estudar'};
+const vai=()=>{const a=aba();ABAS.forEach(x=>$('v-'+x).hidden=x!==a);document.querySelectorAll('nav a').forEach(l=>l.hash==='#'+a?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current'));if(C.size)pinta()};
+addEventListener('hashchange',()=>{vai();scrollTo(0,0)});
+addEventListener('keydown',e=>{if(aba()!=='estudar'||$('dlg').open||!cur||e.ctrlKey||e.metaKey||/INPUT|TEXTAREA/.test(e.target.tagName))return;if(cur.vira&&'1234'.includes(e.key)&&e.key.length===1)nota(+e.key-1);else if(e.key==='Enter'&&e.target.tagName!=='BUTTON'){e.preventDefault();if(cur.nova)nota(-1);else if(!cur.vira)vira();else nota(cur.res?cur.res.ok?2:0:2)}});
+/* ---------- início ---------- */
+let dAtual=dia();setInterval(()=>{if(dia()!==dAtual){dAtual=dia();topo();if(!cur)prox()}},6e4);
+async function abre(rest){const J=n=>fetch(n+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()});
+ try{const[g,s,l,t,p,b]=await Promise.all(['glifos','silabas','logogramas','textos','fotos','tabuletas'].map(J));g.forEach(x=>G[x.c]=x);S=s;L=l;T=t;P=p;TB=b}catch{$('card').innerHTML='<div class="clay"><p>Não foi possível carregar os sinais. Recarregue a página.</p></div><div class="side"></div>';return}
+ monta();try{junta(JSON.parse(localStorage.getItem(KEY)))}catch{}
+ if(rest?.modo)modo=rest.modo;chips();tabs();topo();
+ if(rest?.id&&C.has(rest.id)){cur={c:C.get(rest.id),nova:rest.nova,txt:rest.txt};fila=(rest.fila||[]).filter(f=>C.has(f.id));cont=rest.cont||0;vai()}else{prox();vai()}
+ liga()}
+vai();
+abre();
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
